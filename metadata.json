@@ -1,0 +1,6 @@
+{
+  "name": "Travukwik",
+  "description": "Your gateway to the world — flight reservations, hotel vouchers, tour itineraries, travel insurance, visa consultation, and study abroad advisory from Lagos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
